@@ -1,0 +1,86 @@
+{
+  "version": 3,
+  "cmakeMinimumRequired": {
+    "major": 3,
+    "minor": 25,
+    "patch": 0
+  },
+  "configurePresets": [
+    {
+      "name": "coverage-base",
+      "hidden": true,
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/${presetName}",
+      "cacheVariables": {
+        "CMAKE_CXX_COMPILER": "g++",
+        "CMAKE_BUILD_TYPE": "Debug",
+        "ENABLE_TESTS": "ON",
+        "COVERAGE": "ON"
+      }
+    },
+    {
+      "name": "coverage-none",
+      "inherits": "coverage-base",
+      "displayName": "Coverage: none",
+      "description": "Only the test binaries are instrumented - ShapeFactory.cpp and main.cpp are missing from the report",
+      "cacheVariables": {
+        "COVERAGE_SOLUTION": "none"
+      }
+    },
+    {
+      "name": "coverage-instrument-all",
+      "inherits": "coverage-base",
+      "displayName": "Coverage: instrument-all",
+      "description": "Solution 1: the application is instrumented as well",
+      "cacheVariables": {
+        "COVERAGE_SOLUTION": "instrument-all"
+      }
+    },
+    {
+      "name": "coverage-baseline-test",
+      "inherits": "coverage-base",
+      "displayName": "Coverage: baseline-test",
+      "description": "Solution 2: an extra test binary compiles every source file",
+      "cacheVariables": {
+        "COVERAGE_SOLUTION": "baseline-test"
+      }
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "coverage-none",
+      "configurePreset": "coverage-none"
+    },
+    {
+      "name": "coverage-instrument-all",
+      "configurePreset": "coverage-instrument-all"
+    },
+    {
+      "name": "coverage-baseline-test",
+      "configurePreset": "coverage-baseline-test"
+    }
+  ],
+  "testPresets": [
+    {
+      "name": "coverage-none",
+      "configurePreset": "coverage-none",
+      "output": {
+        "outputOnFailure": true
+      }
+    },
+    {
+      "name": "coverage-instrument-all",
+      "configurePreset": "coverage-instrument-all",
+      "output": {
+        "outputOnFailure": true
+      }
+    },
+    {
+      "name": "coverage-baseline-test",
+      "configurePreset": "coverage-baseline-test",
+      "output": {
+        "outputOnFailure": true
+      }
+    }
+  ]
+}

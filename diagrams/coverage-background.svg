@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#1a2224"/>
+
+  <g transform="translate(434 97)">
+    <rect width="700" height="436" rx="8" fill="#121b1c" stroke="#526566" stroke-width="2"/>
+    <path d="M0 56H700" stroke="#526566" stroke-opacity=".6"/>
+    <circle cx="30" cy="28" r="5" fill="#d79a52"/>
+    <circle cx="49" cy="28" r="5" fill="#779c80"/>
+    <circle cx="68" cy="28" r="5" fill="#637b7b"/>
+    <rect x="99" y="23" width="102" height="8" rx="4" fill="#758b89" opacity=".55"/>
+
+    <g fill="#a8bbb5" opacity=".65">
+      <rect x="44" y="100" width="139" height="10" rx="5"/>
+      <rect x="44" y="174" width="184" height="10" rx="5"/>
+      <rect x="44" y="248" width="158" height="10" rx="5"/>
+      <rect x="44" y="322" width="198" height="10" rx="5"/>
+    </g>
+    <g fill="#718885" opacity=".45">
+      <rect x="44" y="119" width="83" height="6" rx="3"/>
+      <rect x="44" y="193" width="117" height="6" rx="3"/>
+      <rect x="44" y="267" width="94" height="6" rx="3"/>
+      <rect x="44" y="341" width="108" height="6" rx="3"/>
+    </g>
+    <g fill="#314543">
+      <rect x="307" y="103" width="268" height="13" rx="6.5"/>
+      <rect x="307" y="177" width="268" height="13" rx="6.5"/>
+      <rect x="307" y="251" width="268" height="13" rx="6.5"/>
+      <rect x="307" y="325" width="268" height="13" rx="6.5"/>
+    </g>
+    <g fill="#66b579">
+      <rect x="307" y="103" width="242" height="13" rx="6.5"/>
+      <rect x="307" y="177" width="214" height="13" rx="6.5"/>
+      <rect x="307" y="251" width="258" height="13" rx="6.5"/>
+      <rect x="307" y="325" width="232" height="13" rx="6.5"/>
+    </g>
+    <g fill="#94cda1" opacity=".8">
+      <rect x="609" y="104" width="41" height="10" rx="5"/>
+      <rect x="609" y="178" width="41" height="10" rx="5"/>
+      <rect x="609" y="252" width="41" height="10" rx="5"/>
+      <rect x="609" y="326" width="41" height="10" rx="5"/>
+    </g>
+    <g stroke="#8da9a0" stroke-opacity=".15">
+      <path d="M44 145H650 M44 219H650 M44 293H650 M44 367H650"/>
+    </g>
+  </g>
+</svg>

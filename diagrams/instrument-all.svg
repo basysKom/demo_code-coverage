@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 514" width="800" height="514" font-family="'Noto Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif">
+<rect width="800" height="514" fill="#ffffff"/>
+<text x="40" y="34" font-size="18" font-weight="600" fill="#1f2328">Solution 1: the application is instrumented as well</text>
+<text x="40" y="60" font-size="12" fill="#6e7781">source file</text>
+<text x="540" y="60" font-size="12" fill="#6e7781">binary</text>
+<path d="M300,95.0 C420.0,95.0 420.0,145.0 540,145.0" fill="none" stroke="#0969da" stroke-width="1.6"/>
+<path d="M300,145.0 C420.0,145.0 420.0,195.0 540,195.0" fill="none" stroke="#0969da" stroke-width="1.6"/>
+<path d="M300,195.0 C420.0,195.0 420.0,245.0 540,245.0" fill="none" stroke="#0969da" stroke-width="1.6"/>
+<path d="M300,95.0 C420.0,95.0 420.0,295.0 540,295.0" fill="none" stroke="#0969da" stroke-width="1.6"/>
+<path d="M300,245.0 C420.0,245.0 420.0,295.0 540,295.0" fill="none" stroke="#0969da" stroke-width="1.6"/>
+<path d="M300,295.0 C420.0,295.0 420.0,295.0 540,295.0" fill="none" stroke="#0969da" stroke-width="1.6"/>
+<path d="M300,95.0 C420.0,95.0 420.0,345.0 540,345.0" fill="none" stroke="#0969da" stroke-width="1.6"/>
+<path d="M300,145.0 C420.0,145.0 420.0,345.0 540,345.0" fill="none" stroke="#0969da" stroke-width="1.6"/>
+<path d="M300,195.0 C420.0,195.0 420.0,345.0 540,345.0" fill="none" stroke="#0969da" stroke-width="1.6"/>
+<path d="M300,245.0 C420.0,245.0 420.0,345.0 540,345.0" fill="none" stroke="#0969da" stroke-width="1.6"/>
+<path d="M300,295.0 C420.0,295.0 420.0,345.0 540,345.0" fill="none" stroke="#0969da" stroke-width="1.6"/>
+<path d="M300,345.0 C420.0,345.0 420.0,345.0 540,345.0" fill="none" stroke="#0969da" stroke-width="1.6"/>
+<path d="M300,395.0 C420.0,395.0 420.0,345.0 540,345.0" fill="none" stroke="#0969da" stroke-width="1.6"/>
+<rect x="40" y="76.0" width="260" height="38" rx="6" fill="#dafbe1" stroke="#1a7f37" stroke-width="1.5"/>
+<text x="52" y="100.0" font-size="14" fill="#1f2328">Circle.cpp</text>
+<text x="288" y="100.0" font-size="12" font-weight="600" fill="#1a7f37" text-anchor="end">100%</text>
+<rect x="40" y="126.0" width="260" height="38" rx="6" fill="#dafbe1" stroke="#1a7f37" stroke-width="1.5"/>
+<text x="52" y="150.0" font-size="14" fill="#1f2328">Rectangle.cpp</text>
+<text x="288" y="150.0" font-size="12" font-weight="600" fill="#1a7f37" text-anchor="end">100%</text>
+<rect x="40" y="176.0" width="260" height="38" rx="6" fill="#dafbe1" stroke="#1a7f37" stroke-width="1.5"/>
+<text x="52" y="200.0" font-size="14" fill="#1f2328">Triangle.cpp</text>
+<text x="288" y="200.0" font-size="12" font-weight="600" fill="#1a7f37" text-anchor="end">100%</text>
+<rect x="40" y="226.0" width="260" height="38" rx="6" fill="#dafbe1" stroke="#1a7f37" stroke-width="1.5"/>
+<text x="52" y="250.0" font-size="14" fill="#1f2328">InputParser.cpp</text>
+<text x="288" y="250.0" font-size="12" font-weight="600" fill="#1a7f37" text-anchor="end">100%</text>
+<rect x="40" y="276.0" width="260" height="38" rx="6" fill="#dafbe1" stroke="#1a7f37" stroke-width="1.5"/>
+<text x="52" y="300.0" font-size="14" fill="#1f2328">OutputFormatter.cpp</text>
+<text x="288" y="300.0" font-size="12" font-weight="600" fill="#1a7f37" text-anchor="end">100%</text>
+<rect x="40" y="326.0" width="260" height="38" rx="6" fill="#fff8c5" stroke="#9a6700" stroke-width="1.5"/>
+<text x="52" y="350.0" font-size="14" fill="#1f2328">ShapeFactory.cpp</text>
+<text x="288" y="350.0" font-size="12" font-weight="600" fill="#9a6700" text-anchor="end">0%</text>
+<rect x="40" y="376.0" width="260" height="38" rx="6" fill="#fff8c5" stroke="#9a6700" stroke-width="1.5"/>
+<text x="52" y="400.0" font-size="14" fill="#1f2328">main.cpp</text>
+<text x="288" y="400.0" font-size="12" font-weight="600" fill="#9a6700" text-anchor="end">0%</text>
+<rect x="540" y="126.0" width="220" height="38" rx="6" fill="#ddf4ff" stroke="#0969da" stroke-width="1.5"/>
+<text x="552" y="142.0" font-size="14" fill="#1f2328">circle_unittest</text>
+<text x="552" y="157.0" font-size="11" fill="#6e7781">--coverage</text>
+<rect x="540" y="176.0" width="220" height="38" rx="6" fill="#ddf4ff" stroke="#0969da" stroke-width="1.5"/>
+<text x="552" y="192.0" font-size="14" fill="#1f2328">rectangle_unittest</text>
+<text x="552" y="207.0" font-size="11" fill="#6e7781">--coverage</text>
+<rect x="540" y="226.0" width="220" height="38" rx="6" fill="#ddf4ff" stroke="#0969da" stroke-width="1.5"/>
+<text x="552" y="242.0" font-size="14" fill="#1f2328">triangle_unittest</text>
+<text x="552" y="257.0" font-size="11" fill="#6e7781">--coverage</text>
+<rect x="540" y="276.0" width="220" height="38" rx="6" fill="#ddf4ff" stroke="#0969da" stroke-width="1.5"/>
+<text x="552" y="292.0" font-size="14" fill="#1f2328">io_unittest</text>
+<text x="552" y="307.0" font-size="11" fill="#6e7781">--coverage</text>
+<rect x="540" y="326.0" width="220" height="38" rx="6" fill="#ddf4ff" stroke="#0969da" stroke-width="1.5"/>
+<text x="552" y="342.0" font-size="14" fill="#1f2328">ShapeCalculator</text>
+<text x="552" y="357.0" font-size="11" fill="#6e7781">--coverage, not run</text>
+<rect x="40" y="450" width="16" height="16" rx="3" fill="#dafbe1" stroke="#1a7f37" stroke-width="1.5"/>
+<text x="64" y="463" font-size="12" fill="#1f2328">executed by a test</text>
+<rect x="240" y="450" width="16" height="16" rx="3" fill="#fff8c5" stroke="#9a6700" stroke-width="1.5"/>
+<text x="264" y="463" font-size="12" fill="#1f2328">in report, 0% executed</text>
+<rect x="440" y="450" width="16" height="16" rx="3" fill="#ffebe9" stroke="#cf222e" stroke-width="1.5" stroke-dasharray="5 3"/>
+<text x="464" y="463" font-size="12" fill="#1f2328">no .gcno — invisible</text>
+<line x1="40" y1="488" x2="56" y2="488" stroke="#0969da" stroke-width="2"/>
+<text x="64" y="492" font-size="12" fill="#1f2328">compiled with coverage</text>
+<line x1="240" y1="488" x2="256" y2="488" stroke="#c9ced4" stroke-width="2"/>
+<text x="264" y="492" font-size="12" fill="#1f2328">compiled without coverage</text>
+</svg>
